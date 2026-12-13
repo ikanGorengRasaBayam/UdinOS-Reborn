@@ -1,0 +1,7 @@
+[workspace]
+resolver = "2"
+members = ["libudin", "udin-init", "udsh", "udbox"]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
